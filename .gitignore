@@ -1,0 +1,28 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.log
+~$*
+
+# Environment/config files
+.env
+.env.*
+
+# Dependency folders, if code is added later
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
